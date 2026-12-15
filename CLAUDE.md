@@ -1,6 +1,6 @@
 # The Culture Ladder (TCL) website: working brief for Claude
 
-This repository holds the website for *The Culture Ladder* by T. G. L. Hudson, due from CRC Press on 3 May 2027. It is served at **thecultureladder.com**. Read this file before doing any work here.
+This repository holds the website for *The Culture Ladder* by T. G. L. Hudson, due from CRC Press in May 2027. It is served at **thecultureladder.com**. Read this file before doing any work here.
 
 Further books by the author will follow. Build this site for *The Culture Ladder*, but do not design it in a way that assumes it is the author's only book. Whether later books get their own sites is not yet decided.
 

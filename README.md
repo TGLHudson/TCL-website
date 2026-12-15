@@ -1,6 +1,6 @@
 # The Culture Ladder (TCL) website
 
-Source for [thecultureladder.com](https://thecultureladder.com), the website for *The Culture Ladder* by T. G. L. Hudson (CRC Press, 3 May 2027).
+Source for [thecultureladder.com](https://thecultureladder.com), the website for *The Culture Ladder* by T. G. L. Hudson (CRC Press, May 2027).
 
 Work on this site happens in Claude Code sessions. The working brief, with rules and open decisions, is in [CLAUDE.md](CLAUDE.md). Colours, type and components follow [STYLE.md](STYLE.md), the style guide shared with [hudsonglobalconsulting.com](https://hudsonglobalconsulting.com) and [hudsonriskculture.com](https://hudsonriskculture.com).
 
